@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10211e" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <title>LayerTune</title>
+    <script type="module" crossorigin src="./assets/index-RG4CJhc2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CMfTD9Oo.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <!-- Only transform and opacity of plain elements move here: those keep going smoothly while the code of the app loads. -->
+<style>#splash{z-index:10;color:#eef4ee;cursor:default;-webkit-user-select:none;user-select:none;place-items:center;font:700 clamp(2.25rem,10vmin,3.75rem)/1.2 Commissioner Variable,system-ui,sans-serif;display:grid;position:fixed;inset:0;overflow:hidden}.splash-ground{background:#10211e;position:absolute;inset:0}.splash-stack{justify-items:center;animation:.62s cubic-bezier(.65,0,.15,1) 1.18s both splash-up;display:grid;position:relative}.splash-logo{--u:calc(2.7em / 58);width:2.7em;height:2.7em;transition:color .3s;position:relative}.splash-logo i{left:calc(var(--x) * var(--u));top:calc(var(--y) * var(--u));width:calc(var(--w) * var(--u));height:calc(var(--h,12) * var(--u));border-radius:calc(3 * var(--u));will-change:transform;background:currentColor;position:absolute}.splash-logo .layer{transform-origin:0;background:#f4b13a}.splash-logo i:first-child{animation:.46s cubic-bezier(.2,1.25,.35,1) 60ms both splash-side}.splash-logo i:nth-child(2){animation:.44s cubic-bezier(.25,1.3,.4,1) .23s both splash-drop}.splash-logo i:nth-child(3){animation:.44s cubic-bezier(.25,1.3,.4,1) .38s both splash-drop}.splash-logo i:nth-child(4){animation:.52s cubic-bezier(.25,1.2,.4,1) .53s both splash-fall}.splash-name{letter-spacing:-.02em;margin-top:.42em;padding:0 .1em;display:flex;overflow:hidden}.splash-name span{animation:splash-letter .52s cubic-bezier(.2, 1, .3, 1) calc(.72s + var(--i) * 34ms) both}.splash-load{gap:5px;width:3.6em;animation:.38s ease-out 1.42s both splash-fade;display:grid;position:absolute;top:calc(100% + .55em)}.splash-load i{background:#24443f;border-radius:2.5px;height:5px;position:relative;overflow:hidden}.splash-load i:before,.splash-load i:after{content:"";border-radius:inherit;transform-origin:0;background:#f4b13a;position:absolute;inset:0}.splash-load i:after{animation:splash-begin 3.2s cubic-bezier(.1, .6, .3, 1) calc(1.5s + var(--late) * 1s) both}.splash-load i:before{transform:scaleX(clamp(0, calc((var(--done,0) * 1.5 - var(--late))), 1))}.splash-load i:first-child{--late:0}.splash-load i:nth-child(2){--late:.25}.splash-load i:nth-child(3){--late:.5}#splash[data-playing] .splash-logo .layer{animation:.9s ease-in-out infinite alternate splash-play}#splash[data-playing] .splash-logo .layer:nth-child(3){animation-duration:.7s;animation-delay:-520ms}#splash[data-leaving]{pointer-events:none}#splash[data-leaving] .splash-logo{color:var(--text)}@keyframes splash-side{0%{opacity:0;transform:translate(-120%)}}@keyframes splash-drop{0%{opacity:0;transform:translateY(-420%)}}@keyframes splash-fall{0%{opacity:0;transform:translateY(-115%)}}@keyframes splash-letter{0%{transform:translateY(105%)rotate(6deg)}}@keyframes splash-up{to{transform:translateY(-.6em)}}@keyframes splash-fade{0%{opacity:0;transform:translateY(12px)}}@keyframes splash-begin{0%{transform:scaleX(0)}to{transform:scaleX(calc(.3 - var(--late) * .4))}}@keyframes splash-play{0%{transform:none}to{transform:scaleX(.62)}}@media (prefers-reduced-motion:reduce){#splash *,#splash :before,#splash :after{transition:none!important;animation:none!important}.splash-stack{transform:translateY(-.6em)}}</style>
+<div id="splash" aria-hidden="true">
+  <div class="splash-ground"></div>
+  <div class="splash-stack">
+    <div class="splash-logo"><i style="--x:15;--y:46;--w:43"></i><i class="layer" style="--x:15;--y:31;--w:31"></i><i class="layer" style="--x:15;--y:16;--w:19"></i><i style="--x:0;--y:0;--w:12;--h:58"></i></div>
+    <div class="splash-name"><span style="--i:0">L</span><span style="--i:1">a</span><span style="--i:2">y</span><span style="--i:3">e</span><span style="--i:4">r</span><span style="--i:5">T</span><span style="--i:6">u</span><span style="--i:7">n</span><span style="--i:8">e</span></div>
+    <div class="splash-load"><i></i><i></i><i></i></div>
+  </div>
+</div>
+
+    <div id="root"></div>
+  </body>
+</html>

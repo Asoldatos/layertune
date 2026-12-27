@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://layertune.vercel.app/sitemap.xml
