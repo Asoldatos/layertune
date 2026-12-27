@@ -1,6 +1,6 @@
 # LayerTune
 
-A free multitrack music studio for Android and the browser: 267 recorded sounds, no account, no ads.
+A free multitrack music studio for Android and the browser: 267 recorded sounds, a piano roll, drum pads, loops and a mixer. No ads, no account needed.
 
 - **Open it:** https://layertune.vercel.app/studio/
 - **Install it on Android:** download `LayerTune.apk` from [the latest release](../../releases/latest) and follow [the steps](https://layertune.vercel.app/#install)
