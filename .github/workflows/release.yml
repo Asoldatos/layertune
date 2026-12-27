@@ -1,0 +1,26 @@
+name: Release
+on:
+  push:
+    branches: [release-files]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the pieces and compare the checksums
+        run: |
+          for app in LayerTune HMarkDect; do cat "$app".apk.[0-9][0-9] > "$app.apk"; done
+          sha256sum --check SHA256SUMS
+      - name: Make the release
+        run: |
+          tag="v$(cat version)"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            gh release upload "$tag" LayerTune.apk HMarkDect.apk SHA256SUMS --clobber
+          else
+            gh release create "$tag" LayerTune.apk HMarkDect.apk SHA256SUMS --target main --title "LayerTune $(cat version)" --notes-file notes.md --latest
+          fi
