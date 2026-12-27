@@ -5,7 +5,7 @@
   "installCommand": null,
   "outputDirectory": ".",
   "trailingSlash": true,
-  "rewrites": [{ "source": "/cloud/:path*", "destination": "https://br-sweet-rain-bgsssv73-cloud.compute.c-9.eu-central-1.aws.neon.tech/:path*" }],
+  "rewrites": [{ "source": "/cloud/(.*)", "destination": "https://br-sweet-rain-bgsssv73-cloud.compute.c-9.eu-central-1.aws.neon.tech/$1" }],
   "headers": [
     { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] },
     { "source": "/studio/(.*)", "headers": [{ "key": "Cross-Origin-Opener-Policy", "value": "same-origin" }, { "key": "Cross-Origin-Embedder-Policy", "value": "require-corp" }] },
